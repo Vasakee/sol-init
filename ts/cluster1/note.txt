@@ -1,0 +1,11 @@
+Your mint address: 8s2Ccu5onVyCdGUdHY8AS2HEhemJ1tGuusSyQdJHAYj7
+Your ata is: 3NbK1tReeYnT7XPeWFvBMqnZtCpZBSGUwpBNHDCsL7XJ
+Your mint txid: 2jJBRXniBu3ds2MC1LfkXacta7jzd2H6xkx769AoLcsWCawurZv36ibydXhqeUkmpgDXkQQ6TEkgkrBL8kkzBmaQ
+Transfer txid: 5FucVWeuaGLUYYXumYBWFdRTnjffqTnmcva4SMqv6Wya5gNpPLS66AbVcbw8VkWJEZsSFFS9ZVaS2ScrmmHg1EHi
+signature: BKqZSYHFS5au92AkGJWDxmv2FBbDq8n1VK2pnKxyfUUoau1A2ChT4eVXv62duBPbgJGGZqtdg8WWHsBSs8n6bi4
+Your image URI:  https://gateway.irys.xyz/Gx3zr5CZY9Ff5GXnDKog2y53AjRRHNsPBYnXXHqoAFNn
+Your metadata URI: https://gateway.irys.xyz/f7xXkv1VDgDUFarWsK2rFzkzfXRXUrPtL8E7JH2fg2b
+Successfully Minted! Check out your TX here:
+    https://explorer.solana.com/tx/3n4XFSJH9DoXb7ZFdfdPjnYMWA2L3XBCzR5W8b3DboCXobfwo7F6aSz1eRmkmqjAsDBZ9LS1QkAja85cqLmGRKCG?cluster=devnet  
+Mint Address:  C7hpSN7BuLWgGBqfnafwqswsD8vRWSsfK4AEPoKX55nk
+Mint Address:  C7hpSN7BuLWgGBqfnafwqswsD8vRWSsfK4AEPoKX55nk
